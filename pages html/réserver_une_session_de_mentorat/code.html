@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book a Mentorship Session - EduConnect Africa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": {
+                  DEFAULT: "#005A9C",
+                  "light": "#e6f0f7"
+              },
+              "secondary": "#FFA500",
+              "background-light": "#F8F9FA",
+              "background-dark": "#111518",
+              "text-light": "#333333",
+              "text-dark": "#E0E0E0",
+              "border-light": "#E0E0E0",
+              "border-dark": "#3d4c5a",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1a2229",
+              "disabled-light": "#BDBDBD",
+              "disabled-dark": "#4a5568"
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark antialiased">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="container mx-auto max-w-6xl px-4 py-8">
+<div class="flex flex-col gap-8">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2">
+<a class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary dark:hover:text-secondary" href="#">Home</a>
+<span class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<a class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary dark:hover:text-secondary" href="#">Mentors</a>
+<span class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-text-light dark:text-white text-sm font-medium leading-normal">Book Session</span>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center">
+<div class="flex items-center gap-5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-24 w-24 sm:h-32 sm:w-32 flex-shrink-0" data-alt="Profile photo of Dr. Amina Okoro" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABquJdoex00-39LUf1w4kzXRty0wnfI_JMaGIptEFIP3Mi6SGhn7t5bZDOF9r6Oc9kuuc_UkohYq5TlHteAHb_iaQw96R8ykRovSjglBsqq_CjqBUlIMVdiOR532y65vgLmoWf-RA8KslJ3ByKIN_24B4_8hPYzkhpIGGUXG5kS7p2VveRA4sk-UyCIZJ-Z2Ww3hM-u9cb-kGgIK_61KLPqUmRULM6nUQg6b2GysfPaDBCTYV0PipdNf_YeQKAQcxvciiRnNg9i_cM");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-text-light dark:text-white text-2xl sm:text-3xl font-bold leading-tight">Dr. Amina Okoro</p>
+<p class="text-gray-600 dark:text-gray-300 text-base font-normal leading-normal mt-1">Computer Science, University of Ghana</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal mt-2">All times are in your local time: GMT+1</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+<!-- Left Column: Scheduler and Session Details -->
+<div class="lg:col-span-2 flex flex-col gap-8">
+<!-- Calendar and Time Slots -->
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark p-6 rounded-lg">
+<h2 class="text-text-light dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] mb-4">Select a Date &amp; Time</h2>
+<div class="flex flex-col md:flex-row gap-8">
+<!-- CalendarPicker -->
+<div class="flex flex-1 flex-col gap-0.5 max-w-sm mx-auto md:mx-0">
+<div class="flex items-center p-1 justify-between">
+<button class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-secondary rounded-full p-2">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<p class="text-text-light dark:text-white text-base font-bold leading-tight flex-1 text-center">October 2024</p>
+<button class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-secondary rounded-full p-2">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 text-center">
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">S</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">M</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">W</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">T</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">F</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">S</p>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark col-start-4 text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">1</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">2</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">3</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">4</div></button>
+<button class="h-10 w-full text-white text-sm font-medium leading-normal bg-primary rounded-full"><div class="flex size-full items-center justify-center">5</div></button>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">6</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">7</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">8</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">9</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">10</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">11</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">12</div></button>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">13</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">14</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">15</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">16</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">17</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">18</div></button>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">19</div></button>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">20</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">21</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">22</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">23</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">24</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">25</div></button>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">26</div></button>
+<button class="h-10 w-full text-disabled-light dark:text-disabled-dark text-sm font-medium leading-normal cursor-not-allowed"><div class="flex size-full items-center justify-center rounded-full">27</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">28</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">29</div></button>
+<button class="h-10 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:bg-gray-100 dark:hover:bg-gray-700"><div class="flex size-full items-center justify-center rounded-full">30</div></button>
+</div>
+</div>
+<!-- Time Slots -->
+<div class="flex flex-col gap-3 flex-1 pt-1 md:border-l border-border-light dark:border-border-dark md:pl-8">
+<p class="text-text-light dark:text-white font-semibold text-center md:text-left mb-1">Available times for Oct 5</p>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+<button class="border border-border-light dark:border-border-dark text-primary dark:text-secondary text-sm font-semibold py-2 px-3 rounded-md hover:border-primary dark:hover:border-secondary">09:00 AM</button>
+<button class="border border-border-light dark:border-border-dark text-primary dark:text-secondary text-sm font-semibold py-2 px-3 rounded-md hover:border-primary dark:hover:border-secondary">10:30 AM</button>
+<button class="bg-primary border border-primary text-white text-sm font-semibold py-2 px-3 rounded-md">11:00 AM</button>
+<button class="border border-border-light dark:border-border-dark text-primary dark:text-secondary text-sm font-semibold py-2 px-3 rounded-md hover:border-primary dark:hover:border-secondary">02:00 PM</button>
+<button class="border border-border-light dark:border-border-dark text-primary dark:text-secondary text-sm font-semibold py-2 px-3 rounded-md hover:border-primary dark:hover:border-secondary">03:30 PM</button>
+<button class="border border-border-light dark:border-border-dark text-primary dark:text-secondary text-sm font-semibold py-2 px-3 rounded-md hover:border-primary dark:hover:border-secondary">04:00 PM</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Session Preparation -->
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark p-6 rounded-lg">
+<h2 class="text-text-light dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] mb-4">Prepare for your Session</h2>
+<div class="space-y-6">
+<!-- Duration Selector -->
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Select duration</label>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<label class="cursor-pointer border border-border-light dark:border-border-dark rounded-md p-3 text-center has-[:checked]:bg-primary-light has-[:checked]:dark:bg-primary/30 has-[:checked]:border-primary has-[:checked]:dark:border-secondary">
+<input class="sr-only" name="duration" type="radio" value="30"/>
+<span class="font-semibold text-text-light dark:text-text-dark">30 min</span>
+</label>
+<label class="cursor-pointer border border-border-light dark:border-border-dark rounded-md p-3 text-center has-[:checked]:bg-primary-light has-[:checked]:dark:bg-primary/30 has-[:checked]:border-primary has-[:checked]:dark:border-secondary">
+<input checked="" class="sr-only" name="duration" type="radio" value="60"/>
+<span class="font-semibold text-text-light dark:text-text-dark">60 min</span>
+</label>
+<label class="cursor-pointer border border-border-light dark:border-border-dark rounded-md p-3 text-center has-[:checked]:bg-primary-light has-[:checked]:dark:bg-primary/30 has-[:checked]:border-primary has-[:checked]:dark:border-secondary">
+<input class="sr-only" name="duration" type="radio" value="90"/>
+<span class="font-semibold text-text-light dark:text-text-dark">90 min</span>
+</label>
+</div>
+</div>
+<!-- Goals Input -->
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="goals">Your Goals for this Session</label>
+<textarea class="block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary dark:bg-card-dark dark:text-text-dark sm:text-sm" id="goals" name="goals" placeholder="What would you like to discuss? e.g., Career advice, exam preparation..." rows="4"></textarea>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Booking Summary -->
+<div class="lg:col-span-1 sticky top-8">
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark p-6 rounded-lg">
+<h3 class="text-text-light dark:text-white text-xl font-bold leading-tight mb-5">Booking Summary</h3>
+<div class="space-y-4">
+<div class="flex items-start justify-between">
+<span class="text-gray-500 dark:text-gray-400">Mentor</span>
+<span class="font-semibold text-right">Dr. Amina Okoro</span>
+</div>
+<div class="flex items-start justify-between">
+<span class="text-gray-500 dark:text-gray-400">Date</span>
+<span class="font-semibold text-right">Saturday, Oct 5, 2024</span>
+</div>
+<div class="flex items-start justify-between">
+<span class="text-gray-500 dark:text-gray-400">Time</span>
+<span class="font-semibold text-right">11:00 AM (GMT+1)</span>
+</div>
+<div class="flex items-start justify-between">
+<span class="text-gray-500 dark:text-gray-400">Duration</span>
+<span class="font-semibold text-right">60 minutes</span>
+</div>
+</div>
+<div class="w-full h-px bg-border-light dark:bg-border-dark my-6"></div>
+<div class="flex items-baseline justify-between">
+<span class="text-gray-500 dark:text-gray-400">Session Fee</span>
+<span class="text-2xl font-bold text-text-light dark:text-white">$25.00</span>
+</div>
+<button class="mt-6 w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-4 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark disabled:bg-disabled-light dark:disabled:bg-disabled-dark disabled:cursor-not-allowed">Confirm Booking</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

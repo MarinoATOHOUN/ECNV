@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduConnect Africa - Q&amp;A Forum</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#061d32",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-b-[#293138] px-4 sm:px-10 lg:px-20 py-3 bg-white dark:bg-[#111921]">
+<div class="flex items-center gap-4 text-black dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-black dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">EduConnect Africa</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-9">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Mentors</a>
+<a class="text-primary dark:text-white text-sm font-bold leading-normal" href="#">Q&amp;A Forum</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Resources</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="hidden sm:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 dark:bg-primary/20 text-primary dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Log In</span>
+</button>
+<button class="hidden sm:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Sign Up</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent dark:bg-transparent text-gray-500 dark:text-gray-400 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4to4r73_5-SaxHhM78Lce2_P92K4slv1JSBsHgCAMiH19_Vsr__D1nL5Y_B96Am9SMp5K7HwO_tGYKI_kaUAa7P2pFuGZVZbwJz3trTMY8zDYpmSZC4zGa_p-dWnycZaZvtcEO6erGSM4-X9wI-8BWntqGC463aQW7b1C0H22prXidGKh5Y6zCV6G9c1lWUeteXQaFqwNL_Pc4jopnc96kp_OpBAUEP-6ohTr0pUfDfy072TIBZ5kyz70IMEsxm8q8sUFHtf69SC7");'></div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col lg:flex-row gap-8">
+<div class="flex-grow">
+<div class="flex flex-col gap-6">
+<div class="flex flex-wrap justify-between items-center gap-4">
+<div class="flex min-w-72 flex-col gap-2">
+<p class="text-black dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Community Q&amp;A</p>
+<p class="text-gray-500 dark:text-[#9dabb8] text-base font-normal leading-normal">Browse, ask, and answer academic questions from students across Africa.</p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 items-center">
+<div class="flex-grow w-full">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full shadow-sm">
+<div class="text-gray-500 dark:text-[#9dabb8] flex border border-gray-200 dark:border-[#293138] bg-white dark:bg-[#1a242d] items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-black dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-200 dark:border-[#293138] bg-white dark:bg-[#1a242d] focus:border-primary/50 h-full placeholder:text-gray-400 dark:placeholder:text-[#9dabb8] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search for questions about physics, calculus, etc..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex w-full sm:w-auto items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-[#293138] h-12 px-4">
+<p class="text-black dark:text-white text-sm font-medium leading-normal shrink-0">Sort By:</p>
+<select class="bg-transparent text-black dark:text-white border-none focus:ring-0 text-sm font-medium p-0">
+<option>Newest</option>
+<option>Most Voted</option>
+<option>Unanswered</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Question Card 1 -->
+<div class="bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] rounded-xl p-6 flex flex-col gap-4 hover:shadow-lg hover:border-primary/30 transition-shadow duration-200">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="text-lg font-bold text-black dark:text-white cursor-pointer hover:text-primary dark:hover:text-primary/80">How to solve for 'x' in a quadratic equation?</h3>
+<div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-6" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7Ylf0JlRhlZTbSPRt-aOOjgoUE6cfiO1fBdTRkXj___vfZkAU5RQMJ2WYFnDP8fLekEQDb3PkSrtCxyCw0HbqWq5Zi3h6KQm6fQY_Zu-eRb6KoqXr07Xnmgpcl3lMPmdZDvMEJdHCNHWdWV_94nrFyqSyUgKRPXCwH7tWwSG91l4NW7QVYYIys8NkvayJ_p2tPPsF2oWpZq8hPbPkiQEZrYFwkXTd5r3M8bH9A8AzKVNs2LU2R5bDvjmQC5ODqs9TABNpNQIttovY");'></div>
+<span>Amina Kone asked 2 hours ago</span>
+</div>
+</div>
+</div>
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">I'm struggling to understand the quadratic formula and when to apply it. Can someone explain it in simple terms with an example? Specifically, when discriminant b^2-4ac is negative...</p>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary/80">Mathematics</span>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300">High School</span>
+</div>
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">thumb_up</span> 12 Votes</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">chat_bubble</span> 5 Answers</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">visibility</span> 128 Views</div>
+</div>
+</div>
+</div>
+<!-- Question Card 2 -->
+<div class="bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] rounded-xl p-6 flex flex-col gap-4 hover:shadow-lg hover:border-primary/30 transition-shadow duration-200">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="text-lg font-bold text-black dark:text-white cursor-pointer hover:text-primary dark:hover:text-primary/80">What were the primary causes of the Aba Women's Riots of 1929?</h3>
+<div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-6" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6DCBmRNxIHvzW-atnhMcH3fk5PvBwGrq5BMnYKcuJSfxluBybkF0NIjJLqgahNC9r1DJxBdAeNYDkBHFbDzi7tbi8s99h5NnL9-MU5OJbjHvdUCrXIHp7VUCDphn4lRlG1C2xwoeIuwe2xeRclrbJ9x8bkzkTbQz2ecZx2pH8vBbLpJVmdrO7uTWbbAzlNAhsYhWofJ-DGqCg7vO92cOEVPszRsePFeXz_g7N_z3GUsQihNsIqXwYwbfjXN0FvGlEOwCADTvprbjO");'></div>
+<span>Chiamaka Okoro asked 1 day ago</span>
+</div>
+</div>
+</div>
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">My textbook is a bit vague on the socio-economic factors. I'm looking for a more detailed explanation of the events leading up to the protest and its long-term impact on colonial Nigeria.</p>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary/80">History</span>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300">Undergraduate</span>
+</div>
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">thumb_up</span> 28 Votes</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">chat_bubble</span> 8 Answers</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">visibility</span> 450 Views</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-center items-center gap-2">
+<button class="h-10 px-4 rounded-lg flex items-center justify-center text-sm font-medium text-gray-600 dark:text-gray-300 bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] hover:bg-gray-50 dark:hover:bg-[#293138]">Previous</button>
+<button class="h-10 w-10 rounded-lg flex items-center justify-center text-sm font-medium text-white bg-primary border border-primary">1</button>
+<button class="h-10 w-10 rounded-lg flex items-center justify-center text-sm font-medium text-gray-600 dark:text-gray-300 bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] hover:bg-gray-50 dark:hover:bg-[#293138]">2</button>
+<button class="h-10 w-10 rounded-lg flex items-center justify-center text-sm font-medium text-gray-600 dark:text-gray-300 bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] hover:bg-gray-50 dark:hover:bg-[#293138]">3</button>
+<span class="text-gray-500 dark:text-gray-400">...</span>
+<button class="h-10 w-10 rounded-lg flex items-center justify-center text-sm font-medium text-gray-600 dark:text-gray-300 bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] hover:bg-gray-50 dark:hover:bg-[#293138]">10</button>
+<button class="h-10 px-4 rounded-lg flex items-center justify-center text-sm font-medium text-gray-600 dark:text-gray-300 bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] hover:bg-gray-50 dark:hover:bg-[#293138]">Next</button>
+</div>
+</div>
+<aside class="lg:w-80 flex-shrink-0 flex flex-col gap-6">
+<div class="flex justify-center">
+<button class="flex min-w-[84px] max-w-[480px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white gap-2 pl-5 text-base font-bold leading-normal tracking-[0.015em] shadow-lg hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="truncate">Ask a Question</span>
+</button>
+</div>
+<div class="bg-white dark:bg-[#1a242d] border border-gray-200 dark:border-[#293138] rounded-xl p-6">
+<h4 class="text-lg font-bold text-black dark:text-white mb-4">Filter Questions</h4>
+<div class="flex flex-col gap-4">
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300">Subject</label>
+<select class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 dark:border-[#293138] bg-white dark:bg-[#111921] text-black dark:text-white focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-md">
+<option>All Subjects</option>
+<option>Mathematics</option>
+<option>Physics</option>
+<option>History</option>
+<option>Literature</option>
+</select>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300">Study Level</label>
+<select class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 dark:border-[#293138] bg-white dark:bg-[#111921] text-black dark:text-white focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-md">
+<option>All Levels</option>
+<option>High School</option>
+<option>Undergraduate</option>
+<option>Postgraduate</option>
+</select>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300">Country</label>
+<select class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 dark:border-[#293138] bg-white dark:bg-[#111921] text-black dark:text-white focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-md">
+<option>All Countries</option>
+<option>Nigeria</option>
+<option>Kenya</option>
+<option>Ghana</option>
+<option>South Africa</option>
+</select>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</div>
+</body></html>

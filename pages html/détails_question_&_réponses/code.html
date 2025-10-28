@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduConnect Africa - Question Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005A9C",
+                        "secondary": "#F58220",
+                        "background-light": "#F9F9F9",
+                        "background-dark": "#111518",
+                        "text-light": "#333333",
+                        "text-dark": "#FFFFFF",
+                        "border-light": "#E0E0E0",
+                        "border-dark": "#293138",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1d232a",
+                        "muted-light": "#666666",
+                        "muted-dark": "#9dabb8",
+                        "success": "#28a745",
+                        "danger": "#dc3545"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-card-light dark:bg-card-dark border-b border-border-light dark:border-border-dark flex items-center justify-center whitespace-nowrap px-4 sm:px-8">
+<div class="flex items-center justify-between w-full max-w-7xl h-16">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-primary">school</span>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">EduConnect Africa</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-secondary" href="#">Dashboard</a>
+<a class="text-sm font-medium text-primary dark:text-secondary" href="#">Questions</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-secondary" href="#">Mentors</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-secondary" href="#">Resources</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<div class="hidden sm:flex relative items-center">
+<span class="material-symbols-outlined absolute left-3 text-muted-light dark:text-muted-dark pointer-events-none">search</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg bg-background-light dark:bg-background-dark text-sm placeholder:text-muted-light dark:placeholder:text-muted-dark border-border-light dark:border-border-dark focus:border-primary focus:ring-primary h-10 pl-10" placeholder="Search" value=""/>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Ask Question</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark text-muted-light dark:text-muted-dark hover:bg-border-light dark:hover:bg-border-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-base">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar of a person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCY-eIr84ndxpvwZJAnSABOvEEN5HUihEVM7LM4UEr6-cj4gIP6C5PsPKK0qnpcfh4j0MqrldoDPH-DUhZh0detWd2LcxkK5HOMJrNpvLhbLzVs8G1ysEdJeuyAg_3ZU197johRpKYS1ODwB9O7xx3ZHv1qVUMO6BAIg8BdmdsIXG8SG499zRFpIOTEvUSiFJHuduRj4Q7pFehmcS1n4ot-FRHar58hhaqXzbXY3uurHFXpa_q5an1_7iwfM6_iEtmftVOzVthZSH6z");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-8 py-8">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 mb-6">
+<a class="text-muted-light dark:text-muted-dark text-sm font-medium leading-normal hover:text-primary" href="#">Home</a>
+<span class="text-muted-light dark:text-muted-dark text-sm font-medium leading-normal">/</span>
+<a class="text-muted-light dark:text-muted-dark text-sm font-medium leading-normal hover:text-primary" href="#">Mathematics</a>
+<span class="text-muted-light dark:text-muted-dark text-sm font-medium leading-normal">/</span>
+<a class="text-muted-light dark:text-muted-dark text-sm font-medium leading-normal hover:text-primary" href="#">Algebra</a>
+<span class="text-muted-light dark:text-muted-dark text-sm font-medium leading-normal">/</span>
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Solving for X in a Linear Equation</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Column: Question and Answers -->
+<div class="lg:col-span-2 flex flex-col gap-8">
+<!-- Question Card -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg border border-border-light dark:border-border-dark shadow-sm">
+<div class="p-6">
+<h1 class="text-2xl md:text-3xl font-bold mb-4 text-text-light dark:text-text-dark">How do you solve for X in the equation 3(X + 2) = 15?</h1>
+<div class="flex items-center mb-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0" data-alt="Avatar of Amina Kone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZ_6rujQO515vLZCmSjOrvDEPp99psw7TNwbA8tI8dWrtuTmeuOtiGOvjGEhXp7kygYDg65ZRmCOsfqp5FU0nzPkiM3wu4jF6osXc-S-Ed9IuV4it-qKd32HDzJ0DwkB9USlS7PmhJgVoHmQwviFqkklyROEYmcAyjx6qMRRhvCW4fCHXJ55iFHa4vOXbwZrR6cPcTI9rSYCvqkutEYb0bUtJP5ckn0Gkxok6whG9w-2hvoEMIXewyE-IyUXvceRU4VJrwCZcJPEAZ");'></div>
+<div class="ml-3">
+<p class="text-sm font-bold">Amina Kone</p>
+<p class="text-muted-light dark:text-muted-dark text-xs">Posted 2 days ago</p>
+</div>
+</div>
+<div class="prose dark:prose-invert max-w-none text-text-light dark:text-text-dark">
+<p>I'm getting stuck after the distribution step and not sure if I'm applying the order of operations correctly. I've tried to solve it and got X=3, but I want to be sure my method is correct.</p>
+<p>This is what I did:</p>
+<ol>
+<li>Distribute the 3: 3X + 6 = 15</li>
+<li>Subtract 6 from both sides: 3X = 9</li>
+<li>Divide by 3: X = 3</li>
+</ol>
+<p>Is this the right approach? Any help would be appreciated!</p>
+</div>
+</div>
+<div class="border-t border-border-light dark:border-border-dark px-6 py-4 flex items-center justify-between flex-wrap gap-4">
+<!-- Chips -->
+<div class="flex gap-2 flex-wrap">
+<div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 dark:bg-primary/30 px-3">
+<p class="text-primary dark:text-white text-xs font-medium">Mathematics</p>
+</div>
+<div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 dark:bg-primary/30 px-3">
+<p class="text-primary dark:text-white text-xs font-medium">Algebra</p>
+</div>
+<div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 dark:bg-primary/30 px-3">
+<p class="text-primary dark:text-white text-xs font-medium">University - Year 2</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Answers Section -->
+<div>
+<h2 class="text-xl font-bold mb-4">3 Answers</h2>
+<!-- Accepted Answer Card -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg border-2 border-success shadow-md mb-6">
+<div class="flex flex-row items-start justify-start gap-4 p-5">
+<div class="flex flex-col items-center mt-1">
+<button class="text-secondary hover:text-orange-400"><span class="material-symbols-outlined">arrow_upward</span></button>
+<p class="text-lg font-bold my-1 text-text-light dark:text-text-dark">25</p>
+<button class="text-muted-light dark:text-muted-dark hover:text-danger"><span class="material-symbols-outlined">arrow_downward</span></button>
+<span class="material-symbols-outlined text-success mt-4 text-3xl" title="Accepted Answer">check_circle</span>
+</div>
+<div class="flex h-full flex-1 flex-col items-start justify-start">
+<div class="flex w-full flex-row items-center justify-start gap-x-3 mb-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar of David Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkKpaWdxK8efWOyq9lcO72YIChG3N91EZtotPh2-mQ1BiskIAPdlHAzTSrTY4Wn0U3C19fqOykp60WzRxde1UfMENlaUBhgpQ9m6gNHx5ZxBQGFiH0bB0cz_M5at6vsXc3_XvJ_RuyvFnsKq3Q7ZpbT-wd-Bs84uO34eTfI4ezoU72f2q_BoP8WIexK-FcuTySIo8RY8JLthdjtXHpgDk-tJhewNOKBl0eu_jYN-ae5nnjVAoclJZeWZktDw7srM7bqUkNoYoP_eCl");'></div>
+<p class="text-text-light dark:text-text-dark text-sm font-bold">David Chen</p>
+<p class="text-muted-light dark:text-muted-dark text-xs">Answered 2 days ago</p>
+</div>
+<div class="prose dark:prose-invert max-w-none text-text-light dark:text-text-dark">
+<p>Yes, your approach is perfectly correct! You've correctly applied the distributive property and then isolated the variable X. That's the standard and most efficient way to solve this type of linear equation.</p>
+<p>Great job on showing your steps clearly. This demonstrates a solid understanding of the order of operations.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Regular Answer Card -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg border border-border-light dark:border-border-dark shadow-sm mb-6">
+<div class="flex flex-row items-start justify-start gap-4 p-5">
+<div class="flex flex-col items-center mt-1">
+<button class="text-muted-light dark:text-muted-dark hover:text-secondary"><span class="material-symbols-outlined">arrow_upward</span></button>
+<p class="text-lg font-bold my-1 text-text-light dark:text-text-dark">12</p>
+<button class="text-muted-light dark:text-muted-dark hover:text-danger"><span class="material-symbols-outlined">arrow_downward</span></button>
+</div>
+<div class="flex h-full flex-1 flex-col items-start justify-start">
+<div class="flex w-full flex-row items-center justify-start gap-x-3 mb-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar of Fatima Al-Jamil" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfdg1_HOqmWMew-opr5U9HAW-3wwWZFsWI_3ADjTliQMSduqLMBMVhEYlKlFBeR3oCEsWBOz8_MVhobWdWKXK7llvE78ol-xU8PLPdEdbfzwTEcSJZvrNpTx35L37tnRGsIbl7EziZXEqmOSEuX03on42IUXJxsFs-MKszW6wXzTyccQVB2bnIrFmQWKf7oDmJz9qrw433O7VeJZZUN8JnCCUhC4BK6xS5qeKMB9PjG1_QwGeVARtP0jFrLGVk3BLRzhFC-dAzB__l");'></div>
+<p class="text-text-light dark:text-text-dark text-sm font-bold">Fatima Al-Jamil</p>
+<p class="text-muted-light dark:text-muted-dark text-xs">Answered 1 day ago</p>
+</div>
+<div class="prose dark:prose-invert max-w-none text-text-light dark:text-text-dark">
+<p>Your method is spot on! Just to add another perspective, you could also divide by 3 first:</p>
+<p><code>3(X + 2) = 15</code></p>
+<p>Divide both sides by 3:</p>
+<p><code>X + 2 = 5</code></p>
+<p>Then subtract 2 from both sides:</p>
+<p><code>X = 3</code></p>
+<p>Both methods are valid and lead to the same correct answer. Yours is more common, but this can be a useful shortcut sometimes.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Answer Card with Downvote -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg border border-border-light dark:border-border-dark shadow-sm">
+<div class="flex flex-row items-start justify-start gap-4 p-5">
+<div class="flex flex-col items-center mt-1">
+<button class="text-muted-light dark:text-muted-dark hover:text-secondary"><span class="material-symbols-outlined">arrow_upward</span></button>
+<p class="text-lg font-bold my-1 text-text-light dark:text-text-dark">-2</p>
+<button class="text-danger hover:text-red-400"><span class="material-symbols-outlined">arrow_downward</span></button>
+</div>
+<div class="flex h-full flex-1 flex-col items-start justify-start">
+<div class="flex w-full flex-row items-center justify-start gap-x-3 mb-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar of Sam Osei" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjTh53u2yNr71iOKMeQXl_wGmnHqdj_vsc5aAWLcJ78dFuuyv_oNlPUuD13z_gVXa9mwS45g636SFyu_eBb4h6tJjCTBCFhayjdl2Cg53_o4ZiqHBiDFzzHLmaM809CSmsgkZW8xEyHpQY1hiFRWKgdB-_sll8imt4X4qpVBDayO7TQGS8ppzDKBxxN4XaWsA0coVaY315GsgnIHPntaa8l9piLUsV9vSuLHonKDU8oQQ-Kx5zmu-kyz9Fk3abKuWJCINlcs2mCjFW");'></div>
+<p class="text-text-light dark:text-text-dark text-sm font-bold">Sam Osei</p>
+<p class="text-muted-light dark:text-muted-dark text-xs">Answered 20 hours ago</p>
+</div>
+<div class="prose dark:prose-invert max-w-none text-text-light dark:text-text-dark">
+<p>Don't forget to check your answer by plugging X=3 back into the original equation: 3(3 + 2) = 3(5) = 15. It works!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Sidebar -->
+<div class="lg:col-span-1">
+<div class="sticky top-24 flex flex-col gap-6">
+<!-- Question Stats -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg border border-border-light dark:border-border-dark shadow-sm p-6">
+<h3 class="font-bold text-lg mb-4">Question Stats</h3>
+<ul class="space-y-3 text-sm">
+<li class="flex justify-between">
+<span class="text-muted-light dark:text-muted-dark">Subject:</span>
+<span class="font-medium">Mathematics</span>
+</li>
+<li class="flex justify-between">
+<span class="text-muted-light dark:text-muted-dark">Level:</span>
+<span class="font-medium">University - Year 2</span>
+</li>
+<li class="flex justify-between">
+<span class="text-muted-light dark:text-muted-dark">Views:</span>
+<span class="font-medium">1,204</span>
+</li>
+<li class="flex justify-between">
+<span class="text-muted-light dark:text-muted-dark">Answers:</span>
+<span class="font-medium">3</span>
+</li>
+</ul>
+</div>
+<!-- Add Answer Form -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg border border-border-light dark:border-border-dark shadow-sm p-6">
+<h3 class="font-bold text-lg mb-4">Add Your Answer</h3>
+<form>
+<textarea class="form-textarea w-full rounded-lg bg-background-light dark:bg-background-dark border-border-light dark:border-border-dark focus:border-primary focus:ring-primary" placeholder="Compose your answer here..." rows="6"></textarea>
+<button class="mt-4 w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity" type="submit">
+                                    Submit Answer
+                                </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Opportunities Hub - EduConnect Africa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#003366",
+              "secondary": "#FFD700",
+              "background-light": "#F5F5F5",
+              "background-dark": "#111921",
+              "text-light": "#333333",
+              "text-dark": "#F5F5F5",
+              "text-secondary-light": "#666666",
+              "text-secondary-dark": "#9dabb8",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1d2834",
+              "border-light": "#e0e0e0",
+              "border-dark": "#3c4853",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between whitespace-nowrap px-4 py-3">
+<div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">EduConnect Africa</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-8">
+<a class="text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-white" href="#">Home</a>
+<a class="text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-white" href="#">Mentorship</a>
+<a class="text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-white" href="#">Resources</a>
+<a class="text-sm font-bold text-primary dark:text-secondary" href="#">Opportunities</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Log In</span>
+</button>
+<div class="hidden sm:block bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDh5MQ9voPqVo8BXuJFpJ2BP_n0s4WUWyzyhqTHlW2-4iHazkfjs5Z376cUCfRa-MFihD6pHq1OdiZunSiTyOsXIesdoaOmnHQK_WWoENtUahgG6VrwpZWAXsHs1D0r-dDS6Pb8C5bPXPuFqzkSCym6H6HBFONOA7EbVPc86Jpe9UG2HpKhRcMaZBR644diDC4cWjhFJXRk0wdNlMmAOO9LzSwvf5LWlGGJcNerPWhvqX5toe_YbsjZkb_c4LfyIy5iVzMFSehQ8hQx");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="container mx-auto flex-grow px-4 py-8">
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-4">
+<!-- Filtering Sidebar -->
+<aside class="lg:col-span-1">
+<div class="sticky top-24 space-y-6">
+<div class="rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-text-light dark:text-text-dark mb-4">Filter by</h2>
+<!-- Opportunity Type Filter -->
+<div class="space-y-3 border-b border-border-light dark:border-border-dark pb-6">
+<h3 class="font-bold text-text-light dark:text-text-dark">Opportunity Type</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-x-3">
+<input checked="" class="h-5 w-5 rounded border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Scholarships</p>
+</label>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Internships</p>
+</label>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Competitions</p>
+</label>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Training</p>
+</label>
+</div>
+</div>
+<!-- Academic Level Filter -->
+<div class="space-y-3 border-b border-border-light dark:border-border-dark py-6">
+<h3 class="font-bold text-text-light dark:text-text-dark">Academic Level</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded-full border-border-dark bg-transparent text-primary checked:bg-primary focus:ring-0 focus:ring-offset-0" name="academic-level" type="radio"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">High School</p>
+</label>
+<label class="flex items-center gap-x-3">
+<input checked="" class="h-5 w-5 rounded-full border-border-dark bg-transparent text-primary checked:bg-primary focus:ring-0 focus:ring-offset-0" name="academic-level" type="radio"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Undergraduate</p>
+</label>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded-full border-border-dark bg-transparent text-primary checked:bg-primary focus:ring-0 focus:ring-offset-0" name="academic-level" type="radio"/>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Postgraduate</p>
+</label>
+</div>
+</div>
+<!-- Country Filter -->
+<div class="space-y-3 pt-6">
+<h3 class="font-bold text-text-light dark:text-text-dark">Country</h3>
+<div class="relative">
+<select class="w-full appearance-none rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark h-12 px-4 focus:outline-none focus:ring-2 focus:ring-primary/50">
+<option>Nigeria</option>
+<option>Kenya</option>
+<option>South Africa</option>
+<option>Ghana</option>
+<option>Egypt</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-secondary-light dark:text-text-secondary-dark pointer-events-none">expand_more</span>
+</div>
+</div>
+<button class="mt-8 w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal hover:bg-primary/90 transition-colors">Apply Filters</button>
+</div>
+</div>
+</aside>
+<!-- Opportunities Grid -->
+<section class="lg:col-span-3">
+<div class="mb-6">
+<p class="text-4xl font-black leading-tight tracking-[-0.033em] text-text-light dark:text-text-dark">Find Your Next Opportunity</p>
+<p class="text-base font-normal leading-normal text-text-secondary-light dark:text-text-secondary-dark mt-2">Explore scholarships, internships, and academic programs to advance your career.</p>
+</div>
+<div class="mb-6">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark focus-within:ring-2 focus-within:ring-primary/50">
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex items-center justify-center pl-4">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-light dark:text-text-dark focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark px-4 pl-2 text-base font-normal" placeholder="Search by keyword (e.g., engineering scholarship)" value=""/>
+</div>
+</label>
+</div>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<!-- Opportunity Card 1 -->
+<div class="flex flex-col rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 transition-shadow hover:shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">STEM Scholars Program</h3>
+<span class="material-symbols-outlined text-secondary cursor-pointer">bookmark_border</span>
+</div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark mb-4 text-sm flex-grow">A fully-funded scholarship for undergraduate students in Science, Technology, Engineering, and Mathematics fields.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="text-xs font-semibold bg-primary/10 text-primary dark:bg-primary/20 dark:text-secondary px-2 py-1 rounded-full">Scholarship</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">Nigeria</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">Undergraduate</span>
+</div>
+<div class="border-t border-border-light dark:border-border-dark pt-4 mt-auto flex items-center justify-between">
+<div class="text-sm text-text-secondary-light dark:text-text-secondary-dark">
+<span class="font-semibold text-text-light dark:text-text-dark">Deadline:</span> 31 Dec 2024
+                                </div>
+<a class="text-sm font-bold text-primary dark:text-secondary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<!-- Opportunity Card 2 -->
+<div class="flex flex-col rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 transition-shadow hover:shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">Tech Innovators Internship</h3>
+<span class="material-symbols-outlined text-secondary cursor-pointer" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark mb-4 text-sm flex-grow">Join a leading tech company in Kenya for a 3-month paid internship program in software development.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="text-xs font-semibold bg-primary/10 text-primary dark:bg-primary/20 dark:text-secondary px-2 py-1 rounded-full">Internship</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">Kenya</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">Undergraduate</span>
+</div>
+<div class="border-t border-border-light dark:border-border-dark pt-4 mt-auto flex items-center justify-between">
+<div class="text-sm text-text-secondary-light dark:text-text-secondary-dark">
+<span class="font-semibold text-text-light dark:text-text-dark">Deadline:</span> 15 Nov 2024
+                                </div>
+<a class="text-sm font-bold text-primary dark:text-secondary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<!-- Opportunity Card 3 -->
+<div class="flex flex-col rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 transition-shadow hover:shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">African Leadership Challenge</h3>
+<span class="material-symbols-outlined text-secondary cursor-pointer">bookmark_border</span>
+</div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark mb-4 text-sm flex-grow">A continental competition for postgraduate students to solve real-world business challenges. Win seed funding for your idea.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="text-xs font-semibold bg-primary/10 text-primary dark:bg-primary/20 dark:text-secondary px-2 py-1 rounded-full">Competition</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">South Africa</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">Postgraduate</span>
+</div>
+<div class="border-t border-border-light dark:border-border-dark pt-4 mt-auto flex items-center justify-between">
+<div class="text-sm text-text-secondary-light dark:text-text-secondary-dark">
+<span class="font-semibold text-text-light dark:text-text-dark">Deadline:</span> 01 Feb 2025
+                                </div>
+<a class="text-sm font-bold text-primary dark:text-secondary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<!-- Opportunity Card 4 -->
+<div class="flex flex-col rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 transition-shadow hover:shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">Data Science Bootcamp</h3>
+<span class="material-symbols-outlined text-secondary cursor-pointer">bookmark_border</span>
+</div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark mb-4 text-sm flex-grow">An intensive 8-week online training program covering Python, Machine Learning, and Big Data technologies.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="text-xs font-semibold bg-primary/10 text-primary dark:bg-primary/20 dark:text-secondary px-2 py-1 rounded-full">Training</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">Ghana</span>
+<span class="text-xs font-semibold bg-gray-200 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2 py-1 rounded-full">All Levels</span>
+</div>
+<div class="border-t border-border-light dark:border-border-dark pt-4 mt-auto flex items-center justify-between">
+<div class="text-sm text-text-secondary-light dark:text-text-secondary-dark">
+<span class="font-semibold text-text-light dark:text-text-dark">Starts:</span> 20 Oct 2024
+                                </div>
+<a class="text-sm font-bold text-primary dark:text-secondary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<!-- No results found state (example) -->
+<!-- <div class="md:col-span-2 flex flex-col items-center justify-center text-center p-12 rounded-xl bg-card-light dark:bg-card-dark border border-dashed border-border-light dark:border-border-dark">
+                            <span class="material-symbols-outlined text-6xl text-text-secondary-light dark:text-text-secondary-dark mb-4">search_off</span>
+                            <p class="text-xl font-bold text-text-light dark:text-text-dark">No Results Found</p>
+                            <p class="text-text-secondary-light dark:text-text-secondary-dark mt-2">Try adjusting your filters to find what you're looking for.</p>
+                        </div> -->
+</div>
+<!-- Pagination -->
+<div class="mt-8 flex items-center justify-center space-x-2">
+<button class="flex items-center justify-center size-10 rounded-lg border border-border-light dark:border-border-dark text-text-secondary-light dark:text-text-secondary-dark hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-lg bg-primary text-white font-bold">1</button>
+<button class="flex items-center justify-center size-10 rounded-lg text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700 font-bold">2</button>
+<button class="flex items-center justify-center size-10 rounded-lg text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700 font-bold">3</button>
+<span class="text-text-secondary-light dark:text-text-secondary-dark">...</span>
+<button class="flex items-center justify-center size-10 rounded-lg text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700 font-bold">10</button>
+<button class="flex items-center justify-center size-10 rounded-lg border border-border-light dark:border-border-dark text-text-secondary-light dark:text-text-secondary-dark hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduConnect Africa - Direct Messaging</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005A9C",
+                        "background-light": "#F4F6F8",
+                        "background-dark": "#111921",
+                        "accent": "#F5A623",
+                        "neutral-light-bg": "#E5E7EB",
+                        "neutral-text-light": "#6B7280",
+                        "neutral-text-dark": "#1F2937"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen w-full">
+<!-- Left Panel: Sidebar Navigation -->
+<aside class="flex h-full w-20 flex-col items-center bg-white dark:bg-[#1F2937] p-4 font-display">
+<div class="flex flex-col items-center justify-between h-full">
+<div class="flex flex-col items-center gap-6">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Chidike Eze's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmydQL0limasHrC4PuxJP47WjDhIA7eYpGFZkYtrvU_2EZrygq-sSy7LB9EWm63uz3U7sfWmfB6xO7uy7ZQKoHhWcgLKeY9LufGSsOvDt06WPJtA77O3BAqmdEn7DOLv5KE4czm-gDVvQdsHj9xZmRJjl774waPOq-Io7ntWpUtYB_8Sk3w-YdT5sGRzvqg7uaDihlj2IYMUEvqTWdQNQYgmNX1qEw_bhx87AWbwfB8PBlEbMr-Y8Tx_S0Rh6027XDxx_dWJ6EobXL");'></div>
+<nav class="flex flex-col items-center gap-4">
+<a class="p-2 rounded-lg text-neutral-text-light dark:text-gray-400 hover:bg-primary/10 hover:text-primary dark:hover:text-white" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+</a>
+<a class="p-2 rounded-lg text-neutral-text-light dark:text-gray-400 hover:bg-primary/10 hover:text-primary dark:hover:text-white" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+<a class="p-2 rounded-lg bg-primary/10 text-primary dark:text-white" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+</a>
+<a class="p-2 rounded-lg text-neutral-text-light dark:text-gray-400 hover:bg-primary/10 hover:text-primary dark:hover:text-white" href="#">
+<span class="material-symbols-outlined">school</span>
+</a>
+</nav>
+</div>
+<div class="flex flex-col items-center gap-4">
+<a class="p-2 rounded-lg text-neutral-text-light dark:text-gray-400 hover:bg-primary/10 hover:text-primary dark:hover:text-white" href="#">
+<span class="material-symbols-outlined">settings</span>
+</a>
+<a class="p-2 rounded-lg text-neutral-text-light dark:text-gray-400 hover:bg-primary/10 hover:text-primary dark:hover:text-white" href="#">
+<span class="material-symbols-outlined">logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Middle Panel: Conversation List -->
+<main class="flex h-full w-full max-w-sm flex-col border-x border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1F2937]">
+<div class="p-4 border-b border-gray-200 dark:border-gray-700">
+<h1 class="text-2xl font-bold text-neutral-text-dark dark:text-white">Messages</h1>
+<div class="mt-4">
+<label class="flex flex-col w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-11">
+<div class="text-neutral-text-light dark:text-gray-400 flex bg-background-light dark:bg-background-dark items-center justify-center pl-3 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-neutral-text-dark dark:text-white focus:outline-0 focus:ring-0 border-none bg-background-light dark:bg-background-dark focus:border-none h-full placeholder:text-neutral-text-light dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal" placeholder="Search mentors..." value=""/>
+</div>
+</label>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto">
+<!-- Active Conversation Item -->
+<div class="flex items-center gap-4 bg-primary/10 dark:bg-primary/30 px-4 min-h-[72px] py-3 justify-between cursor-pointer border-l-4 border-primary">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Dr. Amina Okoro's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-3DbTCn_SR50k-3cSyl1_k3leCu9m3r2Xa6N-m4oW8o-CPS9X5ExAghZCheUmsxAxCOE9Nub1myqBm78fQQLkjtyRKJtDXIpwzlI-uoq3tKWOAOBY924slQf6t_41wPJwOmqYpVYorGVvr8KjPEiMy2jJyIjYikL8N_2KwF9QbAGTTqHy7DocBE89VpjBmm8m7mxN4MiirjUwRLVrONDHsH7dVxccvpu49HAmj87dWrWp9tLrUlXJlG8iK1TR9RPcv3lH1_dCgo5r");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-neutral-text-dark dark:text-white text-base font-bold leading-normal line-clamp-1">Dr. Amina Okoro</p>
+<p class="text-primary dark:text-blue-300 text-sm font-semibold leading-normal line-clamp-2">Great question, let me find that...</p>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-neutral-text-light dark:text-gray-400 text-xs font-normal leading-normal mb-1">2:45 PM</p>
+<div class="flex items-center justify-end">
+<div class="size-5 rounded-full bg-accent text-white flex items-center justify-center text-xs font-bold">2</div>
+</div>
+</div>
+</div>
+<!-- Unread Conversation Item -->
+<div class="flex items-center gap-4 bg-transparent hover:bg-gray-100 dark:hover:bg-gray-800/50 px-4 min-h-[72px] py-3 justify-between cursor-pointer border-l-4 border-transparent">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Prof. Ben Carter's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJUdqOLYPqAdPvVAR54FFiSobIXIafXpDI9k7zAPzi683ef5s3uKGMK2HDUkCi4pIJNcJ8E_71nLoSfz1t5vaTSwOChH184wOymPhbCeA0vp3g3y8oe-Gs5mV_Z10KbPpg4dOBBghfcT11Yw_fw5-qkU4u6_27eXSA1pi3t2MNPTNG50C-mlI_MpjHggB2iJ9FLZJjtzG_qdS-F2eqtsfQIpCL8HTDDc_XxxJ_GYObw_cpRu38trrhVBOuwKe2V3KiCMJ1swDPLK6O");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-neutral-text-dark dark:text-white text-base font-bold leading-normal line-clamp-1">Prof. Ben Carter</p>
+<p class="text-neutral-text-light dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Yes, I am available to meet this...</p>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-neutral-text-light dark:text-gray-400 text-xs font-normal leading-normal mb-1">11:02 AM</p>
+<div class="flex items-center justify-end">
+<div class="size-5 rounded-full bg-accent text-white flex items-center justify-center text-xs font-bold">1</div>
+</div>
+</div>
+</div>
+<!-- Read Conversation Item -->
+<div class="flex items-center gap-4 bg-transparent hover:bg-gray-100 dark:hover:bg-gray-800/50 px-4 min-h-[72px] py-3 justify-between cursor-pointer border-l-4 border-transparent">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Ms. Fatima Diallo's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCY2t1ZGpu8nLVzT2KbAwdX_IhAqTzo6ONX3px6QGXNyY9EVRfSl6-XsI-jYqLPqv1e8VxMGdWZzlYUDkxmbuWRRT2ed-nnJYm2Qr-rrp3IsMfpNypotoVL6gx6TZMjDKa-RA_Ezg70GknZTIoO-ILbZpjIqaL62CNNVST-xM4m3CGChBp-WLgTxpdSUY3tGr3x3p0LNeDUiBTHamSAapH3JVgfewxxKulwsqWOhDOPX5J0kj-4Usx3SVm0e6wW7q8giS4KM9Rud2zH");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-neutral-text-dark dark:text-white text-base font-medium leading-normal line-clamp-1">Ms. Fatima Diallo</p>
+<p class="text-neutral-text-light dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">You: You're welcome! Happy to help.</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-neutral-text-light dark:text-gray-400 text-xs font-normal leading-normal">Yesterday</p></div>
+</div>
+</div>
+</main>
+<!-- Right Panel: Chat Window -->
+<section class="flex flex-1 flex-col bg-background-light dark:bg-background-dark">
+<!-- Chat Header -->
+<header class="flex items-center gap-4 border-b border-gray-200 dark:border-gray-700 p-4 bg-white dark:bg-[#1F2937]">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Dr. Amina Okoro's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvEE0wby34PFKg3mR0w-ZMBy1kugGwkIrUccO7PZETe36AFXXdZprBuzWkD5tPYdfx-JMwCo--Gf11jw13xlHIEnbdvz6ffqH9dxNeCrv5a_-5QRIFuf2rq7QszmLpaf647NPp1ZD0p4lw79-yGSkcBmSVJ3sQ3AFI0TvguJ9nbd4PEDiBrNYhMkwjPZaVMnuWAvxAtUP6ESyqa0u62o5Rn0McSrjSOgNZBXD-_tH5paKGU0JuQHzoRxrdk0hKlMk-oJlnwSVKIkjz");'></div>
+<span class="absolute bottom-0 right-0 block h-3 w-3 rounded-full bg-green-500 border-2 border-white dark:border-[#1F2937]"></span>
+</div>
+<div class="flex flex-col">
+<h2 class="text-lg font-bold text-neutral-text-dark dark:text-white">Dr. Amina Okoro</h2>
+<p class="text-sm text-green-600 dark:text-green-400 font-medium">Online</p>
+</div>
+</header>
+<!-- Message Area -->
+<div class="flex-1 overflow-y-auto p-6 space-y-6">
+<!-- Date Separator -->
+<div class="flex items-center justify-center my-4">
+<span class="text-xs text-neutral-text-light dark:text-gray-500 font-semibold px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-full">Today</span>
+</div>
+<!-- Incoming Message Bubble -->
+<div class="flex items-end gap-3 max-w-xl">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 shrink-0" data-alt="Dr. Amina Okoro's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC5SuZU2f9fmJIjr_kDx2wgJStggcb7-9vzFRl47_ulhP5s4TOuBatzcRU5LIQcvb97Ru7B7-K8dnMtlgE1-jQrh-kfCXybn2ry7vVxTVp4EY9Z8pivPgLfxhRIHWu1vSTZx88fH3COP3xBaAOsXkz-cQaQYf3-DaRtNoFtOSzoI0QznW-e5ao-4zXe5K9AxrR_sO5ytTwvqMRlGs67fBMliyvaUI8r9sP3b9MaoYhJ3tYWZbU6-71GUw1Y465f2SUhRfobIpJ1xQnH");'></div>
+<div class="flex flex-col gap-1.5">
+<div class="p-3 bg-neutral-light-bg dark:bg-[#2d3748] rounded-xl rounded-bl-lg">
+<p class="text-sm text-neutral-text-dark dark:text-gray-200">Hello! I've reviewed your project proposal. It's very promising, but I have a few suggestions to strengthen your methodology section.</p>
+</div>
+<span class="text-xs text-neutral-text-light dark:text-gray-500 pl-2">2:40 PM</span>
+</div>
+</div>
+<!-- Outgoing Message Bubble -->
+<div class="flex items-end gap-3 justify-end max-w-xl ml-auto">
+<div class="flex flex-col gap-1.5 items-end">
+<div class="p-3 bg-primary rounded-xl rounded-br-lg">
+<p class="text-sm text-white">Thank you, Dr. Okoro! I'd love to hear your feedback. I was struggling a bit with that part.</p>
+</div>
+<span class="text-xs text-neutral-text-light dark:text-gray-500 pr-2">2:42 PM</span>
+</div>
+</div>
+<!-- Incoming Message Bubble -->
+<div class="flex items-end gap-3 max-w-xl">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 shrink-0" data-alt="Dr. Amina Okoro's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxhzhwMyzLhNbINN6AlqQWilwxk5OX8XveqTVBgGeEjKb6U7Z5pzO7H164v1-S2Af2hJYkySC-yenLyAuM9sYkKe-EbAM-PV7kTfx3N4WXY81sM7PKimuxm_UuTGnHN-NZ3kM-xCH0NrfVGx60XglZqZqwEqR1HmIuLro9n_IzYQvvHghpO14XbXWGTUppnXqwJOpJOlfmNW522yMQWPdoeOW_HiAMF1FethBABUCVAilDwdhTzhBFeWjqu8xLo24eQan8_cwucUti");'></div>
+<div class="flex flex-col gap-1.5">
+<div class="p-3 bg-neutral-light-bg dark:bg-[#2d3748] rounded-xl rounded-bl-lg">
+<p class="text-sm text-neutral-text-dark dark:text-gray-200">Great question, let me find that resource for you about qualitative data analysis. I have a great article that should help.</p>
+</div>
+<span class="text-xs text-neutral-text-light dark:text-gray-500 pl-2">2:45 PM</span>
+</div>
+</div>
+</div>
+<!-- Message Composer -->
+<footer class="p-4 bg-white dark:bg-[#1F2937] border-t border-gray-200 dark:border-gray-700">
+<div class="flex items-center gap-4">
+<button class="flex-shrink-0 p-2 text-neutral-text-light dark:text-gray-400 hover:text-primary dark:hover:text-white rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<input class="flex-1 px-4 py-2 text-sm bg-background-light dark:bg-background-dark border-transparent rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-neutral-text-dark dark:text-white placeholder:text-neutral-text-light dark:placeholder:text-gray-400" placeholder="Type your message..." type="text"/>
+<button class="flex-shrink-0 p-2 bg-primary text-white rounded-full">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</footer>
+</section>
+</div>
+</body></html>

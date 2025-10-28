@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ask a Question - EduConnect Africa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#004AAD",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Manrope', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark font-display" style='font-family: Manrope, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-4 sm:px-6 lg:px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">EduConnect Africa</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-center gap-8">
+<div class="flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Browse Questions</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Mentors</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Resources</a>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="hidden sm:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Ask a Question</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-lg">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCB9fsZduQ9fsbt6McAqBjppdTDdfP0eoNbEesDYoQgfY_sQshH3H-B3nuI-XSvGpOIvwls08PoQtF-a85pE2SVdRF8KbrWOQ05Qh53oYi_hzs04Oqf7pZ5NIpvOzPi77cEvOEsEz5S9fWfQi-MtIlvyGxDhiRTsaTwsuAnVTBuGKsAc5rqvTdspSHG_Q5KUszaDvZPJHnG7yZKo0KnA9d9GzsIHz99mp1N73jqDhY-3Cy5PcIq-83cDTLqs87LJ-6gD-QTc8c_Jeqi");'></div>
+</div>
+</header>
+<main class="px-4 flex flex-1 justify-center py-5 sm:py-10">
+<div class="flex flex-col max-w-4xl w-full flex-1">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Ask a New Question</h1>
+</div>
+<!-- Guidance Box -->
+<div class="mx-4 my-2 p-4 rounded-lg bg-primary/10 dark:bg-primary/20 border border-primary/20 dark:border-primary/30">
+<p class="text-primary/80 dark:text-slate-300 text-sm font-normal leading-normal">
+                Tips for a great question: Summarize your problem in the title. Describe what you've tried. Add relevant tags.
+              </p>
+</div>
+<!-- Form Container -->
+<div class="flex flex-col gap-6 p-4">
+<!-- Question Title -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-800 dark:text-white text-base font-medium leading-normal" for="question-title">Question Title</label>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 focus:border-primary h-12 placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 text-base font-normal leading-normal" id="question-title" placeholder="e.g. How to solve for x in a quadratic equation?"/>
+<p class="text-xs text-slate-500 dark:text-slate-400">Be specific and imagine you’re asking a question to another person.</p>
+</div>
+<!-- Question Body with Rich Text Editor -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-800 dark:text-white text-base font-medium leading-normal" for="question-body">Describe your question in detail</label>
+<div class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 focus-within:ring-2 focus-within:ring-primary/50 focus-within:border-primary">
+<div class="flex items-center gap-2 border-b border-slate-300 dark:border-slate-700 p-2">
+<button class="p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg text-slate-600 dark:text-slate-300">format_bold</span></button>
+<button class="p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg text-slate-600 dark:text-slate-300">format_italic</span></button>
+<button class="p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg text-slate-600 dark:text-slate-300">format_list_bulleted</span></button>
+<button class="p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg text-slate-600 dark:text-slate-300">code</span></button>
+<button class="p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg text-slate-600 dark:text-slate-300">image</span></button>
+</div>
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-b-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent min-h-48 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-4 text-base font-normal leading-normal" id="question-body" placeholder="Include all the information someone would need to answer your question. Use the formatting tools for code, lists, and images."></textarea>
+</div>
+</div>
+<!-- Subject and Academic Level -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-slate-800 dark:text-white text-base font-medium leading-normal" for="subject">Select a Subject</label>
+<select class="form-select flex w-full min-w-0 flex-1 rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 focus:border-primary h-12 px-4 text-base font-normal leading-normal" id="subject">
+<option>Mathematics</option>
+<option>Physics</option>
+<option>Chemistry</option>
+<option>History</option>
+<option>Literature</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-800 dark:text-white text-base font-medium leading-normal" for="academic-level">Select Academic Level</label>
+<select class="form-select flex w-full min-w-0 flex-1 rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 focus:border-primary h-12 px-4 text-base font-normal leading-normal" id="academic-level">
+<option>High School</option>
+<option>Undergraduate</option>
+<option>Postgraduate</option>
+</select>
+</div>
+</div>
+<!-- Tags Input -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-800 dark:text-white text-base font-medium leading-normal" for="tags">Tags</label>
+<div class="flex flex-wrap items-center gap-2 p-2 w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 focus-within:ring-2 focus-within:ring-primary/50 focus-within:border-primary">
+<span class="flex items-center gap-1 bg-primary/20 text-primary dark:text-white px-2 py-1 rounded text-sm">calculus <button class="focus:outline-none"><span class="material-symbols-outlined text-xs">close</span></button></span>
+<span class="flex items-center gap-1 bg-primary/20 text-primary dark:text-white px-2 py-1 rounded text-sm">derivatives <button class="focus:outline-none"><span class="material-symbols-outlined text-xs">close</span></button></span>
+<input class="form-input flex-1 min-w-[150px] bg-transparent border-none focus:ring-0 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 h-8" id="tags" placeholder="Add a tag..."/>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400">Add up to 5 tags to describe what your question is about.</p>
+</div>
+<!-- Submit Button -->
+<div class="flex justify-start pt-4">
+<button class="flex min-w-[180px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Submit Your Question</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

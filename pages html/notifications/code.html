@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifications - EduConnect Africa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#061d32",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex flex-col w-64 bg-[#1e293b] text-white shrink-0">
+<div class="flex flex-col h-full p-4">
+<div class="flex flex-col gap-4 flex-grow">
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar for Amara Diallo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAU22J_QbUHK825_lT00-Gi3a1pl-NxLP2hjnP5L4UxFAELWUZmUPZGLCqGhBVKQSTfZN4zgOMkqjRxC-hgiyIBFP8ghn3cToMJckye2TQC1oZs1EysICdkKdeNbBnwr3uKZfZosgEFzUNJ-bpXcLuBc6x-ahpeyRm5zaLWfshpzvFuiEPQKz_jBhlNaVvP1pcVUYz0TmnRhurjnnfOipDHJ0WNP74Ut6NusJn9YYefNZDl3vsSYTddYXHkyZUJerWNQ833I55n77Gx");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Amara Diallo</h1>
+<p class="text-gray-400 text-sm font-normal leading-normal">Student</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 text-gray-300 hover:bg-primary/50 hover:text-white rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-sm font-medium leading-normal">Home</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-300 hover:bg-primary/50 hover:text-white rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<p class="text-sm font-medium leading-normal">My Questions</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-300 hover:bg-primary/50 hover:text-white rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium leading-normal">Mentors</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary text-white" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<p class="text-sm font-medium leading-normal">Notifications</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-300 hover:bg-primary/50 hover:text-white rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+<p class="text-sm font-medium leading-normal">Messages</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-1 border-t border-white/10 pt-4">
+<a class="flex items-center gap-3 px-3 py-2 text-gray-300 hover:bg-primary/50 hover:text-white rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-300 hover:bg-primary/50 hover:text-white rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Log out</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-6 lg:p-10">
+<div class="max-w-4xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between items-center gap-4 mb-8">
+<h1 class="text-4xl font-black leading-tight tracking-[-0.033em] text-gray-900 dark:text-white">Notifications</h1>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary dark:text-white dark:bg-primary/30 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">
+<span class="truncate">Mark all as read</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-lg bg-transparent text-gray-500 dark:text-gray-400 hover:bg-primary/20 dark:hover:bg-primary/30 hover:text-primary dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined text-xl">settings</span>
+</button>
+</div>
+</div>
+<!-- Chips/Filters -->
+<div class="flex gap-2 p-1 overflow-x-auto mb-6">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary text-white pl-4 pr-4">
+<p class="text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-white/20 pl-4 pr-4 transition-colors">
+<p class="text-sm font-medium leading-normal">Unread</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-white/20 pl-4 pr-4 transition-colors">
+<p class="text-sm font-medium leading-normal">Messages</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-white/20 pl-4 pr-4 transition-colors">
+<p class="text-sm font-medium leading-normal">Answers</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-white/20 pl-4 pr-4 transition-colors">
+<p class="text-sm font-medium leading-normal">Sessions</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-white/20 pl-4 pr-4 transition-colors">
+<p class="text-sm font-medium leading-normal">Opportunities</p>
+</button>
+</div>
+<!-- Notification List -->
+<div class="flex flex-col gap-4">
+<!-- SectionHeader -->
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white px-2 pt-2">Recent</h2>
+<!-- ListItem: Unread Message -->
+<div class="flex gap-4 bg-gray-100 dark:bg-white/5 px-4 py-3 justify-between items-center rounded-xl hover:bg-gray-200 dark:hover:bg-white/10 transition-colors cursor-pointer">
+<div class="flex items-start gap-4 flex-grow">
+<div class="text-primary dark:text-white flex items-center justify-center rounded-full bg-primary/20 dark:bg-primary/30 shrink-0 size-11">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">New Message</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal"><strong>Chiamaka Obinna</strong> sent you a new message.</p>
+<p class="text-gray-500 dark:text-gray-500 text-sm font-normal leading-normal mt-1">5m ago</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center">
+<div class="size-2.5 rounded-full bg-[#4A90E2]"></div>
+</div>
+</div>
+</div>
+<!-- ListItem: Unread Answer -->
+<div class="flex gap-4 bg-gray-100 dark:bg-white/5 px-4 py-3 justify-between items-center rounded-xl hover:bg-gray-200 dark:hover:bg-white/10 transition-colors cursor-pointer">
+<div class="flex items-start gap-4 flex-grow">
+<div class="text-primary dark:text-white flex items-center justify-center rounded-full bg-primary/20 dark:bg-primary/30 shrink-0 size-11">
+<span class="material-symbols-outlined">question_answer</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">New Answer</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">Your question about <strong>'Calculus Differentiation'</strong> has a new answer.</p>
+<p class="text-gray-500 dark:text-gray-500 text-sm font-normal leading-normal mt-1">15m ago</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center">
+<div class="size-2.5 rounded-full bg-[#4A90E2]"></div>
+</div>
+</div>
+</div>
+<!-- SectionHeader -->
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white px-2 pt-5">Yesterday</h2>
+<!-- ListItem: Read Session Reminder -->
+<div class="flex gap-4 bg-transparent dark:bg-transparent px-4 py-3 justify-between items-center rounded-xl hover:bg-gray-200 dark:hover:bg-white/10 transition-colors cursor-pointer">
+<div class="flex items-start gap-4 flex-grow">
+<div class="text-gray-600 dark:text-gray-400 flex items-center justify-center rounded-full bg-gray-200 dark:bg-white/10 shrink-0 size-11">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Session Reminder</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">Your mentorship session with <strong>Dr. Efe</strong> is tomorrow at 10:00 AM.</p>
+<p class="text-gray-500 dark:text-gray-500 text-sm font-normal leading-normal mt-1">Yesterday</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center"></div>
+</div>
+</div>
+<!-- ListItem: Read Opportunity -->
+<div class="flex gap-4 bg-transparent dark:bg-transparent px-4 py-3 justify-between items-center rounded-xl hover:bg-gray-200 dark:hover:bg-white/10 transition-colors cursor-pointer">
+<div class="flex items-start gap-4 flex-grow">
+<div class="text-gray-600 dark:text-gray-400 flex items-center justify-center rounded-full bg-gray-200 dark:bg-white/10 shrink-0 size-11">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">New Opportunity</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">A new scholarship opportunity from <strong>'Tech Leaders Africa'</strong> has been posted.</p>
+<p class="text-gray-500 dark:text-gray-500 text-sm font-normal leading-normal mt-1">Yesterday</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center"></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

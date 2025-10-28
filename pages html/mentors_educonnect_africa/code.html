@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Find a Mentor - EduConnect Africa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#061d32",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200;
+            }
+        }
+    </style>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar Start -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-b-[#293138] px-4 sm:px-6 lg:px-10 py-3 fixed top-0 left-0 right-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-50">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="size-6 text-primary dark:text-white">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">EduConnect Africa</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-center items-center gap-9">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-primary dark:text-white text-sm font-bold leading-normal" href="#">Find a Mentor</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white text-sm font-medium leading-normal" href="#">Messages</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-200/50 dark:bg-[#293138] text-gray-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0">
+<span class="material-symbols-outlined text-gray-600 dark:text-white">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAd1p_14JPhMtOU9aUhkdlShaczNmZpELCVzAASJ8cldTqrD8zl28B9EXToQJhsH0IDVJ2c5jvV_qQ70H3n6yZxBwKOjourRdeZY2UtY4_HRwb1gL1fLnVBnDB13HUr8jNqR2dpmn2c2lLHf_5NgnrYFdlLVq3If-glj7VZMuxFIwdnWKjbT1Qfb5NhCdht5o-8NfJaQU33XL5NF2fvI5yDpat-Q0gV5-hTjXQnmiQw1fX1fBrOlsmcMXbuY9aDqtYUa9p1LPq71AdK");'></div>
+</div>
+</header>
+<!-- TopNavBar End -->
+<main class="px-4 sm:px-6 lg:px-8 flex flex-1 justify-center py-5 pt-24">
+<div class="layout-content-container flex flex-col w-full max-w-6xl flex-1">
+<!-- PageHeading Start -->
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<p class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Find Your Mentor</p>
+</div>
+<!-- PageHeading End -->
+<!-- Search and Filters Start -->
+<div class="flex flex-col md:flex-row gap-3 p-4">
+<!-- SearchBar Start -->
+<div class="flex-grow">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full shadow-sm">
+<div class="text-gray-400 dark:text-[#9dabb8] flex border-r-0 border border-gray-200 dark:border-[#293138] bg-white dark:bg-[#293138] items-center justify-center pl-4 rounded-l-lg">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-l-0 border-gray-200 dark:border-[#293138] bg-white dark:bg-[#293138] h-full placeholder:text-gray-400 dark:placeholder:text-[#9dabb8] px-4 pl-2 text-base font-normal leading-normal" placeholder="Search by name, skill, or company..." value=""/>
+</div>
+</label>
+</div>
+<!-- SearchBar End -->
+<!-- Chips Start -->
+<div class="flex gap-3 overflow-x-auto">
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-[#293138] px-4 shadow-sm border border-gray-200 dark:border-transparent">
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Domain</p>
+<span class="material-symbols-outlined text-gray-500 dark:text-white">expand_more</span>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-[#293138] px-4 shadow-sm border border-gray-200 dark:border-transparent">
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Country</p>
+<span class="material-symbols-outlined text-gray-500 dark:text-white">expand_more</span>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-[#293138] px-4 shadow-sm border border-gray-200 dark:border-transparent">
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Availability</p>
+<span class="material-symbols-outlined text-gray-500 dark:text-white">expand_more</span>
+</button>
+</div>
+<!-- Chips End -->
+</div>
+<!-- Search and Filters End -->
+<!-- Mentor Grid Start -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-4">
+<!-- Mentor Card 1 -->
+<div class="flex flex-col gap-4 text-center p-6 bg-white dark:bg-primary/10 rounded-xl border border-gray-200 dark:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full mx-auto max-w-32" data-alt="Profile picture of Dr. Amina Okoro" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJsr7ZDF6RC-faz5tSlouML8JFaHrF1VAznv8e49Lq6x1AoXtIUA6Ltnno6kFjnGeNE0q2UsYFEgtP-iNrUfpQ183miiztV08IzTsT490WtCbl-FCqY_tUzXFrL_FKHv66vRCX8YvVso3h465alrA-d-GUt1pP6T1iz36-JHfLQc5DKgEbce4IlT1cMRhVDR_Oqlaf0CW0fxJIpELc4pPTAK-zGVhbS1z-yCenWCfeoYqRdFWihkshBPHWRwjMOVmpU5oDZOvzYawu");'></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-normal">Dr. Amina Okoro</p>
+<p class="text-gray-500 dark:text-gray-300 text-sm font-normal leading-normal">Senior Software Engineer at Google</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-base">star</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">4.8 (92 reviews)</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 justify-center mt-2">
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Python</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Career Advice</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Interview Prep</span>
+</div>
+<button class="mt-4 w-full flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary text-white text-sm font-bold leading-normal hover:bg-opacity-90 transition-colors">View Profile</button>
+</div>
+<!-- Mentor Card 2 -->
+<div class="flex flex-col gap-4 text-center p-6 bg-white dark:bg-primary/10 rounded-xl border border-gray-200 dark:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full mx-auto max-w-32" data-alt="Profile picture of Jide Kalu" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDz8Vg0sk06eSyhY38YcbFTe-puVdtA269DnIPsRa0TTL5xi2b_-AYyfzOWjRuK4l_NVLa1dOBruvG-xLniG_TBXE4Xs-n-MskdPlIUghAdfZfhrIOIgkuI5TMnuCwtpiHuACqtrj8WueBQHcByBOVgNuN74IEuIWTzoCw1bqFg1A2LmNMLegBgZRhfxze5rMwGITeiZfyEdhGuM7SCkIrsIID89XKUhNWnMeloiJ5tfXKvSHP4QI41Rgy4nhWMPBhQnlVMMtrCnwD5");'></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-normal">Jide Kalu</p>
+<p class="text-gray-500 dark:text-gray-300 text-sm font-normal leading-normal">Lead Product Manager at Paystack</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-base">star</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">4.9 (115 reviews)</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 justify-center mt-2">
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Product Mgt</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Fintech</span>
+</div>
+<button class="mt-4 w-full flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary text-white text-sm font-bold leading-normal hover:bg-opacity-90 transition-colors">View Profile</button>
+</div>
+<!-- Mentor Card 3 -->
+<div class="flex flex-col gap-4 text-center p-6 bg-white dark:bg-primary/10 rounded-xl border border-gray-200 dark:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full mx-auto max-w-32" data-alt="Profile picture of Fatima Bello" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA01Cm-sBH8Qn_1WCKrZz-4lW7sGC09kJlM_-8knw6MsdluRnNeQV7m1USMXf4QVqbGIQwLQetT2rkI5cjjSy-ZEgy-bARdroPsJlVeCrG2gdpcT5IO0f5puG-sOSlYS-K_aWrbXW0iRf-SdqXfT33_KJPV2mCoMOpitOwEi9Z_u81G5n5huTmh74p81QBWeEWavHqNV1EIOSZNFxNE4nvplRyFOcdK6M27v-cToJt5uG919g0Lw8p7HpSQN1eLdDMyu7dUlT_f1acP");'></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-normal">Fatima Bello</p>
+<p class="text-gray-500 dark:text-gray-300 text-sm font-normal leading-normal">Medical Doctor &amp; Researcher</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-base">star</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">5.0 (78 reviews)</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 justify-center mt-2">
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Medicine</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Research</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Public Health</span>
+</div>
+<button class="mt-4 w-full flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary text-white text-sm font-bold leading-normal hover:bg-opacity-90 transition-colors">View Profile</button>
+</div>
+<!-- Mentor Card 4 -->
+<div class="flex flex-col gap-4 text-center p-6 bg-white dark:bg-primary/10 rounded-xl border border-gray-200 dark:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full mx-auto max-w-32" data-alt="Profile picture of Samuel Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQBFiG91kkQFGhSNvTAdrmNhDvwr25fa6u58W8uwSvHI8-vI3rDbwV59Ww_1GYJKvOJX4JXaC3t8dGZm6Ya2TvLD5qUPeThJCpVGsWmBRCaD0sYJI17_Ts_12MZXOw_o-Kh1jQGkN6u4XyZ8lsUTl8Ane0MLKrqdECsq7UamRh3G-dFzyeQV1RpGENZgI3liFKqRHWNeOMevYOt6FVkjNUzddBTnpE28V9PAXFpfzaQFfkojHcywQfDTLrrzGJ8UTmVK0KWeUszyCG");'></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-normal">Samuel Chen</p>
+<p class="text-gray-500 dark:text-gray-300 text-sm font-normal leading-normal">Business Strategy Consultant</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-base">star</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">4.7 (64 reviews)</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 justify-center mt-2">
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Business</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Startups</span>
+</div>
+<button class="mt-4 w-full flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary text-white text-sm font-bold leading-normal hover:bg-opacity-90 transition-colors">View Profile</button>
+</div>
+<!-- Mentor Card 5 -->
+<div class="flex flex-col gap-4 text-center p-6 bg-white dark:bg-primary/10 rounded-xl border border-gray-200 dark:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full mx-auto max-w-32" data-alt="Profile picture of Nneka Eze" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBswPTIN2otRmVwHSwQbxxmW3Bx5wvR3ZS7gIYlnD5VlbURKJXfLzUFZZCiKw3E4U4PEyid4Dst-trpNtwOrLSTPcWdtKcxryBIoYfImvXHE5vNkHonr5p-4MNSI5ONQ4eDhiH7_BiGlkRfCanG71lcvyYUehlxixhVLZ4xr11SxOqRMfGReGiT_VcZwJLm0Z5zGo181F3CoX2pWomh7aQgKKGmx72ZRt1VNJXhBXennXYCSlbk5wsjtfZch714S4RGBQf0I_sorrlR");'></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-normal">Nneka Eze</p>
+<p class="text-gray-500 dark:text-gray-300 text-sm font-normal leading-normal">Data Scientist at Flutterwave</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-base">star</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">4.9 (101 reviews)</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 justify-center mt-2">
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Data Science</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Machine Learning</span>
+</div>
+<button class="mt-4 w-full flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary text-white text-sm font-bold leading-normal hover:bg-opacity-90 transition-colors">View Profile</button>
+</div>
+<!-- Mentor Card 6 -->
+<div class="flex flex-col gap-4 text-center p-6 bg-white dark:bg-primary/10 rounded-xl border border-gray-200 dark:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full mx-auto max-w-32" data-alt="Profile picture of David Osei" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJhuFQae31M72G2ppspBi48dloyyaQ_zIxS2uz3jz1feaoaFDvD4-aDtUi9_f9Uc5HsaeU6cTzeDAGa6TuwnL5sZdI1xGQJIWgi3os3skn3cAI7nWUXe9X5MXKK9BCkLfYzfh23dZ--gcLYf1DNm9OHI0QlxjqvmbGqXSNh4kJEYKkozryy2HttRz72oMwQMn2ws2opCf-Wpwl1YzTvyEJpEbzZepOwt-f0eNiFLN3i8VAViDYR2nvmLQHaTV68mxKMi6Oldp634tf");'></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-normal">David Osei</p>
+<p class="text-gray-500 dark:text-gray-300 text-sm font-normal leading-normal">Civil Engineer at BuildAfrica</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-base">star</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">4.8 (85 reviews)</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 justify-center mt-2">
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Engineering</span>
+<span class="text-xs font-medium bg-primary/10 text-primary dark:bg-primary/20 dark:text-sky-300 py-1 px-2.5 rounded-full">Construction</span>
+</div>
+<button class="mt-4 w-full flex h-10 items-center justify-center gap-x-2 rounded-lg bg-primary text-white text-sm font-bold leading-normal hover:bg-opacity-90 transition-colors">View Profile</button>
+</div>
+</div>
+<!-- Mentor Grid End -->
+<!-- Pagination Start -->
+<div class="flex items-center justify-center gap-4 p-4 mt-8">
+<button class="flex items-center justify-center h-10 px-4 rounded-lg bg-white dark:bg-[#293138] border border-gray-200 dark:border-primary/20 text-gray-600 dark:text-gray-300 text-sm font-medium hover:bg-gray-50 dark:hover:bg-primary/20 disabled:opacity-50 disabled:cursor-not-allowed">
+<span class="material-symbols-outlined mr-2 text-base">arrow_back</span>
+                            Previous
+                        </button>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center h-10 w-10 rounded-lg bg-primary text-white text-sm font-bold">1</button>
+<button class="flex items-center justify-center h-10 w-10 rounded-lg bg-white dark:bg-[#293138] text-gray-600 dark:text-gray-300 text-sm font-medium hover:bg-gray-50 dark:hover:bg-primary/20">2</button>
+<button class="flex items-center justify-center h-10 w-10 rounded-lg bg-white dark:bg-[#293138] text-gray-600 dark:text-gray-300 text-sm font-medium hover:bg-gray-50 dark:hover:bg-primary/20">3</button>
+<span class="text-gray-500 dark:text-gray-400">...</span>
+<button class="flex items-center justify-center h-10 w-10 rounded-lg bg-white dark:bg-[#293138] text-gray-600 dark:text-gray-300 text-sm font-medium hover:bg-gray-50 dark:hover:bg-primary/20">10</button>
+</div>
+<button class="flex items-center justify-center h-10 px-4 rounded-lg bg-white dark:bg-[#293138] border border-gray-200 dark:border-primary/20 text-gray-600 dark:text-gray-300 text-sm font-medium hover:bg-gray-50 dark:hover:bg-primary/20">
+                            Next
+                            <span class="material-symbols-outlined ml-2 text-base">arrow_forward</span>
+</button>
+</div>
+<!-- Pagination End -->
+</div>
+</main>
+</div>
+</div>
+</body></html>
